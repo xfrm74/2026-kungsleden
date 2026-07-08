@@ -20,3 +20,6 @@
 
 ## Odkazy
 - [links.md](links.md) – externí články/cestopisy o Kungsledenu
+
+## GPX
+- [export.gpx](export.gpx) – GPX soubor celé trasy
