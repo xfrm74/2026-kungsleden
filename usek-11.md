@@ -10,6 +10,7 @@
 
 Celkem dle mapy: **~21,2 km / 7:20 h** (odpovídá dříve spočtenému GPX Track 11: ~21,4 km, +916/-1017 m).
 
+- https://mapy.com/s/monotofuva
 ![Úsek 11 – mapa trasy](pics/usek-11.png)
 
 ## Loď / jiný přesun

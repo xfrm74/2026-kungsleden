@@ -9,6 +9,7 @@
 - **Převýšení:** +383 m / -534 m (celkově klesající, ze Sälky přes náhorní plošinu k Singi a pak dolů podél řeky Kitkajåkka ke Kebnekaise)
 - V Singi trasa opouští hlavní severojižní trasu Kungsledenu a odbočuje na východ k masivu Kebnekaise – **Singi je jen průchozí bod bez nocování**, stejně jako Tjäktja den předtím.
 
+- https://mapy.com/s/govopetuza
 ![Úsek 4 – mapa trasy](pics/usek-04.png)
 
 ## Loď / jiný přesun

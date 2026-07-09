@@ -9,6 +9,7 @@
 - **Převýšení:** +505 m / -555 m
 - Po přeplavení jezera trasa stoupá a klesá přes hřeben mezi Teusajaure a údolím u Vakkotavare.
 
+- https://mapy.com/s/gobepogaho
 ![Úsek 8 – mapa trasy](pics/usek-08.png)
 
 ## Loď / jiný přesun

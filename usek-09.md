@@ -12,6 +12,7 @@ Jediný úsek celé trasy, který se nejde pěšky – jde o silniční spojení
 
 Celkem dle mapy: **~30 km / 7:44 h** (čas odpovídá pěší chůzi po silnici, reálně se jede autobusem). Vzdálenost odpovídá Wikipedii, která uvádí přesně "29.5 km stretch of road... covered by bus".
 
+- https://mapy.com/s/gebotecesa
 ![Úsek 9 – mapa trasy](pics/usek-09.png)
 
 ## Loď / jiný přesun

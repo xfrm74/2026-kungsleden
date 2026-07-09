@@ -9,6 +9,7 @@
 - **Délka pěší části:** 20 km (5:52 h) + cca 2 km lodí Kebnats–Saltoluokta
 - **Převýšení:** +514 m / -262 m (dle GPX, celý úsek Kebnats→Sitojaure)
 
+- https://mapy.com/s/cezemokelu
 ![Úsek 10 – mapa trasy](pics/usek-10.png)
 
 ## Loď / jiný přesun

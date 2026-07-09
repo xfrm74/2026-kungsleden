@@ -8,6 +8,7 @@
 - **Převýšení:** +509 m / -479 m
 - Trasa stoupá z Alesjaure na Tjäktjapasset (nejvyšší bod celého severního Kungsledenu, cca 1150 m, pod vrcholem Tjäktjahjälmen 1906 m) a pak sestupuje do údolí k Sälce. **Chata Tjäktja leží přímo na trase u průsmyku, ale trasa přes ni pouze prochází bez nocování** – proto je tento úsek o dost delší (25,1 km) než oficiální dvoudenní rozdělení Alesjaure–Tjäktja–Sälka (13+12 km).
 
+- https://mapy.com/s/raburataza
 ![Úsek 3 – mapa trasy](pics/usek-03.png)
 
 ## Loď / jiný přesun

@@ -9,6 +9,7 @@
 - **Převýšení:** +208 m / -313 m (mírně klesající)
 - Krátká trasa podél řeky Kitkajåkka/Kaitumjåkka mezi dvěma jezery, dobře značená a nenáročná.
 
+- https://mapy.com/s/kojugakapa
 ![Úsek 7 – mapa trasy](pics/usek-07.png)
 
 ## Loď / jiný přesun

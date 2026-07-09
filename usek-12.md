@@ -10,6 +10,7 @@
 
 Celkem dle mapy: **~23,6 km / 6:46 h**. Pěší část za přeplavbou (19,5 km) odpovídá dříve spočtenému GPX Track 12 (~19,6 km, +504/-513 m) – GPX logicky nezahrnuje úsek přes vodu.
 
+- https://mapy.com/s/hohapufeho
 ![Úsek 12 – mapa trasy](pics/usek-12.png)
 
 ## Loď / jiný přesun

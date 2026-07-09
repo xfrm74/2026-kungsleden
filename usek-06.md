@@ -9,6 +9,7 @@
 - **Převýšení:** +444 m / -512 m (mírně klesající, ze Singi trasa pokračuje na jih do údolí k jezeru Kaitumjaure)
 - Trasa se v Singi znovu napojuje na hlavní severojižní Kungsleden (stejný bod, kterým se úsek 4 odbočovalo ke Kebnekaise) a pokračuje k jezeru Kaitumjaure. **Singi je opět jen průchozí bod bez nocování.**
 
+- https://mapy.com/s/jusejomena
 ![Úsek 6 – mapa trasy](pics/usek-06.png)
 
 ## Loď / jiný přesun
