@@ -9,6 +9,8 @@
 - **Délka pěší části:** 20 km (5:52 h) + cca 2 km lodí Kebnats–Saltoluokta
 - **Převýšení:** +514 m / -262 m (dle GPX, celý úsek Kebnats→Sitojaure)
 
+![Úsek 10 – mapa trasy](pics/usek-10.png)
+
 ## Loď / jiný přesun
 - 🚤 **Kebnats → Saltoluokta** – M/S Langas (provozuje STF), jede 2–4× denně dle sezóny. Přesná cena není na webu STF veřejně uvedená ("lístky online i na lodi") – **doporučeno koupit/rezervovat předem online** (stf.se, sekce Saltoluokta), platba kartou možná. Navazuje na bus z Vakkotavare (úsek 9).
 - 🚤 **Sitojaure – přístav na jižním konci** – nástupní bod pro loď na úsek 11, cca 406 m od chaty Sitojaure (viz úsek 11 pro detaily rezervace/vlajky).

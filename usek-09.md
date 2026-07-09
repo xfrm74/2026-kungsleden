@@ -12,6 +12,8 @@ Jediný úsek celé trasy, který se nejde pěšky – jde o silniční spojení
 
 Celkem dle mapy: **~30 km / 7:44 h** (čas odpovídá pěší chůzi po silnici, reálně se jede autobusem). Vzdálenost odpovídá Wikipedii, která uvádí přesně "29.5 km stretch of road... covered by bus".
 
+![Úsek 9 – mapa trasy](pics/usek-09.png)
+
 ## Loď / jiný přesun
 
 - Autobus jede pouze **1× denně** – klíčová je návaznost na ranní loď z Teusajaure (viz úsek 8), jinak spojení nelze stihnout.

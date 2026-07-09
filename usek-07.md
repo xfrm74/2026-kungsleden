@@ -9,6 +9,8 @@
 - **Převýšení:** +208 m / -313 m (mírně klesající)
 - Krátká trasa podél řeky Kitkajåkka/Kaitumjåkka mezi dvěma jezery, dobře značená a nenáročná.
 
+![Úsek 7 – mapa trasy](pics/usek-07.png)
+
 ## Loď / jiný přesun
 - Žádný v průběhu tohoto dne – přístaviště veslic je sice cílem trasy (65 m za chatou Teusajaure), ale samotné přeplavení jezera se odehrává až následující den (Teusajaure → Vakkotavare, úsek 8).
 

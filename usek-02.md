@@ -9,6 +9,8 @@
 - **Převýšení:** +495 m / -191 m (postupné stoupání údolím řeky Kamajåkka/Alisjohka do vyšší, otevřenější tundry)
 - Trasa opouští lesní pásmo Abiskojaure a stoupá do otevřené hornaté tundry mezi vrcholy Gárddenvárri (1156 m) a Adnječjårro (1755 m) – exponovanější vůči počasí a větru než úsek 1.
 
+![Úsek 2 – mapa trasy](pics/usek-02.png)
+
 ## Loď / jiný přesun
 - Žádný na hlavní trase. Existuje volitelná placená loď zkracující část úseku Abiskojaure–Alesjaure (cca 240 SEK dle staršího zdroje) – řešení pro případ špatného počasí nebo únavy, standardně se ale jde pěšky.
 

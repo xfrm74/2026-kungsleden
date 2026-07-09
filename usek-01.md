@@ -9,6 +9,8 @@
 - **Převýšení:** +210 m / -104 m (mírně stoupající, žádný náročný terén)
 - Trasa vede podél řeky Abiskojåkka/jezera Torneträsk okrajem Abisko National Parku, převážně po zpevněné/dobře značené stezce (první úsek Kungsledenu, nejfrekventovanější).
 
+![Úsek 1 – mapa trasy](pics/usek-01.png)
+
 ## Loď / jiný přesun
 - Žádný – celá trasa pěšky, žádná řeka/jezero k překonání lodí.
 

@@ -8,6 +8,8 @@
 
 Celkem dle mapy: **~16 km / 4:12 h** (odpovídá dříve spočtenému GPX Track 13: ~15,4 km, +199/-364 m).
 
+![Úsek 13 – mapa trasy](pics/usek-13.png)
+
 ## Loď / jiný přesun
 
 - Žádná loď v tomto úseku není potřeba – čistě pěší trasa.

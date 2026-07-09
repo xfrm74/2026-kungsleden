@@ -7,6 +7,8 @@
 - **Čas (mapy.cz odhad):** 8:30 h – celodenní výlet, počítej s brzkým odchodem a rezervou na horší počasí
 - **Převýšení:** +1543 m / -1544 m (celý výstup a sestup ze stanice v cca 690 m n. m. na vrchol a zpět)
 
+![Úsek 5 – mapa trasy](pics/usek-05.png)
+
 ## Loď / jiný přesun
 - Žádný – čistě pěší (resp. částečně po ledovci, viz rizika).
 

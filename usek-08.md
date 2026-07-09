@@ -9,6 +9,8 @@
 - **Převýšení:** +505 m / -555 m
 - Po přeplavení jezera trasa stoupá a klesá přes hřeben mezi Teusajaure a údolím u Vakkotavare.
 
+![Úsek 8 – mapa trasy](pics/usek-08.png)
+
 ## Loď / jiný přesun
 - 🚤 **Přeplavení jezera Teusajaure hned na startu dne** – dvě možnosti: (a) placený přívoz hlídačem chaty Teusajaure, nebo (b) zdarma samoobslužné veslice kraje (Norrbotten County Board) – musí být vždy aspoň jedna loďka na obou březích, jinak je nutné odveslovat druhou loďku zpět.
 - **Ceny placeného přívozu (ověřeno na stf.se, sezóna 2026):** dospělí 26+ a mládež 16–25 let: **150 SEK člen / 200 SEK nečlen**; děti 6–15 let: 0 SEK člen / 50 SEK nečlen; děti 0–5 let zdarma. Pouze hotovost (SEK, případně EUR/NOK) nebo karta.
